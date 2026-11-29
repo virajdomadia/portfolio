@@ -28,7 +28,7 @@ Pagecraft moved up from fifth so the three strongest, most different stories shi
 
 | # | Project | Identity | v1 | v2 | v3 | v4 (unique) | Planned h | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **Tripsmith** | AI agent with tool calling | Agency website (35) | Booking engine (20.5) + v2.5 Strengthen (62.5) + v2.6 Hardening (23) | AI trip planner (21) | **MCP server**: 4 tools as a thin adapter over the v3 registry; two read the catalogue, two return handoff links; no payment, reservation or lead creation (≈ 9 core, re-estimated at step 3) | ≈ 171 (v1–v3 ≈ 162 + v4 ≈ 9) | v1–v3 ✅ (14 Nov) · v4 **next** |
+| 1 | **Tripsmith** | AI agent with tool calling | Agency website (35) | Booking engine (20.5) + v2.5 Strengthen (62.5) + v2.6 Hardening (23) | AI trip planner (21) | **MCP server**: 4 tools as a thin adapter over the v3 registry; two read the catalogue, two return handoff links; no payment or reservation (≈ 9 core, re-estimated at step 3). 4.1b: 12 tools; the public MCP creates nothing except an enquiry the customer confirms in their assistant | ≈ 171 (v1–v3 ≈ 162 + v4 ≈ 9) | v1–v3 ✅ (14 Nov) · v4 **next** |
 | 2 | **Frontrow** | Concurrency + realtime | Box office (18) | Live hall (10) | Full house (10) | **In your pocket**: native Expo app, offline wallet, push, multi-scanner check-in with provisional offline scans (16) | 54 | planned |
 | 3 | **Pagecraft** | CRDT / editor engineering | Solo studio (18) | Studio session (14) | Pro (13) | **Your domain, your code**: custom domains, static export, GitHub push, import of Pagecraft's own export (8) | 53 | planned |
 | 4 | **Platter** | Geo + realtime dispatch | Kitchen (16) | Rush (11) | Fleet, incl. **native rider app** (16) | **Order together**: group cart + shared tracking (6) | 49 | planned |
@@ -53,7 +53,7 @@ Both native apps: Expo (React Native, TypeScript), the same FastAPI API with bea
 | Pagecraft | Export | Round-trip guaranteed for Pagecraft's own export format only |
 | Platter | ETA | "Measured from our own history" (average ± 1 SD), not "learned" |
 | Platter | Events | `order_events` is the durable log; `LISTEN/NOTIFY` is only a wake-up |
-| Tripsmith | MCP | Single agency, no tenancy; MCP creates nothing: `startBooking` / `startEnquiry` return links and the customer acts on the site; no contact details in MCP or URLs; client identity is diagnostic, never trusted |
+| Tripsmith | MCP | Single agency, no tenancy; the public MCP creates nothing except an enquiry the customer confirms in their assistant: `startBooking` / `startEnquiry` return links and the customer acts on the site, `previewEnquiry` / `confirmEnquiry` (4.1b) send an enquiry only with the exact summary the customer approved; no full contact details in tool results, logs or URLs; client identity is diagnostic, never trusted |
 
 ## Decisions (resolved 2026-11-19)
 
