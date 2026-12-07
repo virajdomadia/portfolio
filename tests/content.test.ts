@@ -10,8 +10,11 @@ describe('content', () => {
     for (const p of content.projects) {
       expect(p.live).toMatch(/^https:\/\/.+\.(vercel\.app|virajdomadia\.com)$/)
       expect(p.repo).toBe(`https://github.com/virajdomadia/${p.slug}`)
-      // Tripsmith is complete (v3, 2026-11-14); the other five are still landing pages.
-      expect(p.status).toMatch(p.slug === 'tripsmith' ? /^v3 live/ : /^Live$/)
+      // All four are complete through v4 (2026-12-07), each with a case-study page and two résumé lines.
+      expect(p.status).toBe('v4 · complete')
+      expect(p.detail, p.slug).toBeDefined()
+      expect(p.detail!.versions.some((v) => v.name.startsWith('v4') && v.state === 'shipped'), p.slug).toBe(true)
+      expect(p.resume).toHaveLength(2)
     }
   })
   it('has 30 tools across four layers with honest years (≤ 2)', () => {
@@ -25,6 +28,8 @@ describe('content', () => {
     expect(content.experience[0].title).toBe('Software Engineer · Zapigo')
     expect(content.experience[1].title).toBe('IT Executive · Venus Vacations Pvt. Ltd')
     expect(content.person.phone).toBe('+918828091294')
+    // Frontrow, Pagecraft and Platter stream over server-sent events, not WebSockets.
+    expect(text).not.toContain('WebSockets')
     for (const retired of ['5 apps live', 'UI libraries for Accenture', 'Full Stack Developer', 'example.com', 'Mumbai, IN']) expect(text).not.toContain(retired)
     for (const alt of [content.about.photoAlt, content.hero.bgAlt, content.band.alt]) expect(alt).toMatch(/^Illustration/)
   })

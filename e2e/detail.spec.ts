@@ -44,12 +44,13 @@ test('SEO: canonical, one JSON-LD graph with SoftwareSourceCode + BreadcrumbList
   const og = await request.get(`${URL}/opengraph-image`); expect(og.status()).toBe(200); expect(og.headers()['content-type']).toContain('image/png')
 })
 
-test('a project without a detail page is a 404, and only Tripsmith links to one from home', async ({ page, request }) => {
-  expect((await page.goto('/projects/frontrow'))?.status()).toBe(404)
-  expect((await request.get('/projects/frontrow/opengraph-image')).status()).toBe(404)
+test('an unknown project is a 404, and home links to all four detail pages', async ({ page, request }) => {
+  expect((await page.goto('/projects/offcut'))?.status()).toBe(404)
+  expect((await request.get('/projects/offcut/opengraph-image')).status()).toBe(404)
+  for (const slug of ['frontrow', 'pagecraft', 'platter']) expect((await page.goto(`/projects/${slug}`))?.status()).toBe(200)
   await page.goto('/')
-  await expect(page.getByRole('link', { name: 'View project →' })).toHaveCount(1)
-  await page.getByRole('link', { name: 'View project →' }).click()
+  await expect(page.getByRole('link', { name: 'View project →' })).toHaveCount(4)
+  await page.getByRole('link', { name: 'View project →' }).first().click()
   await expect(page).toHaveURL(/\/projects\/tripsmith$/)
 })
 

@@ -8,7 +8,7 @@ Viraj Domadia is a frontend-heavy full-stack developer based in Bengaluru, origi
 
 ## Experience
 
-- Software Engineer · Zapigo (2025-10 → present): Own the frontend of zapigo.com: Next.js 16, React 19, TypeScript, Tailwind v4, TanStack Query, Zustand and React Aria, with Vitest + Playwright tests and Sentry monitoring. Built Personal Invites end to end — create and share a digital invitation in under 30 seconds — including its FastAPI + PostgreSQL backend.
+- Software Engineer · Zapigo (2025-10 → present): Part of the team building zapigo.com, working across the frontend and the backend. Frontend in Next.js 16, React 19, TypeScript, Tailwind v4, TanStack Query, Zustand and React Aria, with Vitest + Playwright tests and Sentry monitoring. Built Personal Invites end to end — create and share a digital invitation in under 30 seconds — including its FastAPI + PostgreSQL backend.
 - IT Executive · Venus Vacations Pvt. Ltd (2024-07 → 2025-11): Ran the company’s IT and hardware. Alongside that, built the company website with a custom booking engine end to end — React front, Node/Express API, MongoDB — taken through internal review, not deployed.
 - Application Development Associate · Accenture (2022-12 → 2023-07): Backup and support engineer on an enterprise client account: monitored NetBackup jobs, handled incidents and restores, and worked to SLAs in a large operations team.
 
@@ -26,10 +26,10 @@ Viraj Domadia is a frontend-heavy full-stack developer based in Bengaluru, origi
 
 ## Projects
 
-- **Tripsmith** (Travel + AI trip planner; v3 live · complete — ai trip planner + bookings): A travel agency’s booking site with an AI trip planner that only quotes the real catalogue — live seats, deposits, Razorpay (test mode), GST invoices, refunds and an owner desk that reads every chat. Live: https://tripsmith.virajdomadia.com · Source: https://github.com/virajdomadia/tripsmith
-- **Frontrow** (Live seat-map ticketing; live): Movie and concert tickets on a live seat map: tap a seat and it is held for ten minutes and greys out for everyone else — Redis holds, transactions, idempotent payments, QR tickets. Live: https://frontrow.virajdomadia.com · Source: https://github.com/virajdomadia/frontrow
-- **Pagecraft** (Co-edited website builder; live): A landing-page editor two people use at the same time — live cursors, conflict-free merges, version history — then one click publishes it to its own subdomain. Live: https://pagecraft.virajdomadia.com · Source: https://github.com/virajdomadia/pagecraft
-- **Platter** (Food delivery + live tracking; live): Customer, restaurant and rider apps on one order state machine — restaurants within a radius, live rider location on the customer’s map, role-checked transitions. Live: https://platter.virajdomadia.com · Source: https://github.com/virajdomadia/platter
+- **Tripsmith** (Travel + AI trip planner; v4 · complete): A travel agency’s booking site with an AI trip planner that can only quote the real catalogue — live seats, deposits, Razorpay, GST invoices, refunds — plus an MCP server so Claude or ChatGPT can plan a trip. Live: https://tripsmith.virajdomadia.com · Source: https://github.com/virajdomadia/tripsmith
+- **Frontrow** (Movie ticketing marketplace; v4 · complete): Movie tickets on a live seat map: a tapped seat is held for ten minutes and greys out for everyone else. Cinemas run shows and the door from an owner console and an Expo app that scans offline. Live: https://frontrow.virajdomadia.com · Source: https://github.com/virajdomadia/frontrow
+- **Pagecraft** (Co-edited website builder; v4 · complete): A one-page website builder on a CRDT document: two people edit at once with live cursors, publish to their own address, and export the site as files that open with no network. Live: https://pagecraft.virajdomadia.com · Source: https://github.com/virajdomadia/pagecraft
+- **Platter** (Food delivery + live tracking; v4 · complete): Food delivery with customer, restaurant, rider and admin apps on one order state machine. Kitchens within reach via PostGIS, the rider moving live on your map, and a group cart on one link. Live: https://platter.virajdomadia.com · Source: https://github.com/virajdomadia/platter
 
 Every project has a live URL and a public repo — open one, then read the code.
 
@@ -93,6 +93,9 @@ Every project has a live URL and a public repo — open one, then read the code.
 
 - [Home](https://virajdomadia.com/)
 - [Tripsmith — project page](https://virajdomadia.com/projects/tripsmith)
+- [Frontrow — project page](https://virajdomadia.com/projects/frontrow)
+- [Pagecraft — project page](https://virajdomadia.com/projects/pagecraft)
+- [Platter — project page](https://virajdomadia.com/projects/platter)
 - [Résumé PDF](https://virajdomadia.com/Viraj-Domadia-Resume.pdf)
 
 ## Tripsmith — case study
@@ -101,7 +104,7 @@ A travel agency’s booking site: an AI trip planner on the real catalogue, live
 
 **The problem.** A small Indian tour agency sells fixed-date group trips: a set itinerary, a price per person and a limited number of seats per departure. Most run on WhatsApp, phone calls and a spreadsheet, so two people can pay for the same last seat, prices are worked out by hand, and nobody can see who changed a booking. Tripsmith is that agency’s own site, built so every seat, rupee and change is accounted for.
 
-**What I built.** A Next.js site with 14 packages and 51 departures; package and destination pages are generated ahead of time and refresh on demand when the owner edits them. A FastAPI + Postgres API behind it. Customers book with live seats, add-ons, deals, early-bird prices and coupons; pay in full or a 25% deposit through Razorpay in test mode; get a PDF voucher and GST invoice; and sign in with an emailed 6-digit code to manage their trips. Customers can also join a waitlist on a sold-out date, change their date, save and compare trips, fill in traveller details and open a trip pack a week before they leave. The owner runs bookings, refunds, enquiries, packages, coupons, reviews and counter bookings over Razorpay Payment Links from an admin desk on the same API, with a departure calendar and reports that reconcile with the bookings CSV. On every public page an AI trip planner plans the trip in a chat: it searches live packages, checks dates and seats, opens the booking sheet pre-filled or hands the chat to a person, and the owner reads every conversation in a log.
+**What I built.** A Next.js site with 14 packages and 51 departures; package and destination pages are generated ahead of time and refresh on demand when the owner edits them. A FastAPI + Postgres API behind it. Customers book with live seats, add-ons, deals, early-bird prices and coupons; pay in full or a 25% deposit through Razorpay in test mode; get a PDF voucher and GST invoice; and sign in with an emailed 6-digit code to manage their trips. Customers can also join a waitlist on a sold-out date, change their date, save and compare trips, fill in traveller details and open a trip pack a week before they leave. The owner runs bookings, refunds, enquiries, packages, coupons, reviews and counter bookings over Razorpay Payment Links from an admin desk on the same API, with a departure calendar and reports that reconcile with the bookings CSV. On every public page an AI trip planner plans the trip in a chat: it searches live packages, checks dates and seats, opens the booking sheet pre-filled or hands the chat to a person, and the owner reads every conversation in a log. The same tools are served as a public MCP server, so Claude, ChatGPT or any MCP client can plan a Tripsmith trip and send an enquiry the customer confirms.
 
 **Key decisions.**
 1. The server owns the price — Every quote is built on the server in whole paise: deal, then early-bird, then coupon, with add-ons added last. The browser never sends a price; the owner’s counter screen sends the total it expects and gets 409 price_changed if it moved.
@@ -116,5 +119,76 @@ A travel agency’s booking site: an AI trip planner on the real catalogue, live
 - v2.5 Strengthen (shipped): Deposits, add-ons, early-bird, a waitlist, date change, refunds + GST documents, traveller details, a trip pack, saved trips + compare, counter booking, a departure calendar, reports and automatic emails.
 - v2.6 Hardening (shipped): A four-track audit closed: money edge cases, demo-owner limits, CI gates, indexes, and every business rule served from one API.
 - v3 AI trip planner (shipped): Chat that searches the catalog, checks live seats, opens the booking or hands off to a person; streaming guardrail, owner log, no-AI quick finder.
+- v4 Tripsmith anywhere (shipped): A public MCP server: 12 tools over the same catalogue for Claude, ChatGPT or Cursor, an enquiry sent only after the customer confirms the exact summary, fail-closed limits and logs with no personal data.
+- v4.2 Your account in your assistant (next): OAuth 2.1 sign-in, a consent page and Connected apps, customer tools and owner tools with money actions approved on the admin site. Built and reviewed; launching next.
 
-**Outcome.** Complete and live at tripsmith.virajdomadia.com, taking bookings in Razorpay test mode, with the AI trip planner on every public page at ₹0 a chat. Over 1,150 API tests and over 740 web tests, with a forced-race test on every lock path, plus 23 real-model evals run by hand (23/23). CI runs three jobs: web, api, and an OpenAPI contract check that fails if the generated types drift. The booking page scores 88 on PageSpeed mobile with the booking sheet open.
+**Outcome.** Complete and live at tripsmith.virajdomadia.com, taking bookings in Razorpay test mode, with the AI trip planner on every public page at ₹0 a chat. Over 1,150 API tests and over 740 web tests, with a forced-race test on every lock path, plus 23 real-model evals run by hand (23/23). CI runs three jobs: web, api, and an OpenAPI contract check that fails if the generated types drift. The booking page scores 88 on PageSpeed mobile with the booking sheet open. The MCP server’s 12 tools run the chat’s own code (parity-tested), and the SDK’s own client smoke-tests the live server after every deploy.
+
+## Frontrow — case study
+
+A movie-ticket marketplace with a live seat map, ten-minute holds, QR tickets, a cinema owner console and an offline door scanner. Page: https://virajdomadia.com/projects/frontrow
+
+**The problem.** Booking a cinema seat is a race. Two people tap the same seat in the same second, a payment lands after the hold ran out, and at the door two ushers scan the same ticket in a lobby with no signal. Most clones fake the hard parts with a single-user flow. Frontrow is a three-sided marketplace (customers, cinema owners and Frontrow staff) built so a seat is sold once and a ticket gets in once, whatever order things happen in.
+
+**What I built.** A Next.js site and a FastAPI + Postgres API, with Redis for holds. Customers browse real films now showing in Bengaluru, pick a language, day and show, choose seats on an SVG seat map where other people’s taps appear in under a second, sign in with an emailed code, pay through Razorpay in test mode and get one QR per seat. Later they can review the film or join a waitlist when a show is full. Cinema owners register, set up screens, schedule a month of shows at once, run the day on a live Today board, sell at the counter, block seats, cancel a show (every buyer refunded once), and read sales reports, weekly payouts and a seat heatmap. Staff approve cinemas, keep the film catalogue, support customers and moderate reviews. An Expo app covers all three roles. It books on the same seat-map code as the website, keeps tickets on the phone for when there’s no signal, and gives owners a door scanner that works offline.
+
+**Key decisions.**
+1. All seats or none, in one Redis round trip — One Lua script checks every requested seat and holds them all or none, so there is no gap between the check and the hold. Every change publishes on the show’s channel, and open seat maps listen on a server-sent-event stream that only wakes on a change. A quiet hall costs no Redis commands. Test: 20 concurrent holders, exactly one wins.
+2. Redis is the fast path, Postgres is the guard — Tickets have UNIQUE (show, seat), inserted in one transaction under the order’s row lock. If a hold lapses mid-payment and someone else buys the seat, the insert fails and the payment is refunded through Razorpay automatically, so no seat is ever sold twice.
+3. Every way money arrives runs one confirm() — The Checkout callback, the HMAC-checked webhook (deduplicated by event id) and the demo gateway all call the same function. The first one to arrive issues the tickets and the rest change nothing. The API captures each authorised payment itself instead of trusting auto-capture timing.
+4. Offline scans are provisional; the server decides — Before the doors open, each phone downloads an Ed25519-signed list of SHA-512 ticket hashes, so a copied list can’t be turned into tickets. Offline scans queue up. When the phone reconnects, each scan runs the same atomic “stamp if not stamped” UPDATE: the first to commit is confirmed and a later one is flagged as a duplicate for a person. A test syncs two phones in both orders and the ticket is counted once.
+5. Demo logins are a sandbox, not an account — The one-click demo owner and staff are view-only with customer details masked. The demo door scans its own hidden business, which resets after 15 idle minutes, so a visitor can try everything without touching real tickets or money.
+
+**Versions.**
+- v1 Box office (shipped): Films, showtimes, the seat map with 10-minute holds, email-code sign-in, Razorpay checkout and QR tickets; cinema owners set up screens and shows and scan at the door; staff run the catalogue and approvals.
+- v2 Live hall (shipped): Live seats over SSE, a live Today board, counter sales and blocked seats on the same map, cancel a show with one refund each, staff support and suspensions, a marketplace view.
+- v3 Full house (shipped): Reviews after scan-in, a waitlist, sales reports, weekly payouts, a seat heatmap and review moderation.
+- v4 In your pocket (shipped): One Expo app for all three roles: book on the live seat map, tickets that open offline, push; an offline door scanner with signed scan lists and multi-phone sync.
+
+**Outcome.** Live at frontrow.virajdomadia.com with real films and fictional cinemas, Razorpay in test mode, and one-click demos for all three roles. Over 180 API tests, including the 20-way hold race, a double payment for one seat, webhook replays and offline sync in both orders, plus web and mobile tests for the shared seat map and scan logic. Each version went through an independent code, security and UI review before it merged.
+
+## Pagecraft — case study
+
+A website builder on a CRDT: edit together with live cursors, publish in a click, export, import and keep version history. Page: https://virajdomadia.com/projects/pagecraft
+
+**The problem.** A small business owner wants one good page: a café, a studio, a consultant. They usually build it with a friend or a designer, which means two people sending screenshots back and forth, and site builders that keep the page locked in their own database. Pagecraft lets two people edit the same page at the same moment without overwriting each other, publishes in one click, and lets the owner leave with their files.
+
+**What I built.** A Next.js editor and a FastAPI + Postgres API. Six templates, ten section types with two or three layouts each, editing right on the canvas, drag to reorder, themes and photo uploads. Publishing goes to /s/<slug> with on-demand revalidation. Teammates are invited by email and edit live: cursors, selections and carets show over server-sent events, with version history, restore and a diff before publishing. On top of that are a Pro plan on Razorpay Subscriptions, a contact form with a site inbox, page views with a sparkline, “Rewrite with AI” on Google Gemini, and comments on sections. v4 adds export to a static zip, push to GitHub on every publish, import from a zip, and custom domains through the Vercel Domains API. GitHub push, custom domains and Pro billing are built and tested against mocked APIs, and switch on once their keys are set.
+
+**Key decisions.**
+1. The document is a CRDT from day one — Each site is one Yjs document: every typed string is a Y.Text that merges per character, and enums and URLs are last-writer-wins. The same JSON ↔ Yjs rules exist in TypeScript and in Python (pycrdt), so a template built on the server opens in the browser, and live co-editing in v2 was an addition rather than a rewrite.
+2. An append-only log, compacted on serverless — The browser batches its updates every 100 ms and posts one merged blob, kept in localStorage until the API acknowledges it. The API appends it under the site’s row lock with a gap-free sequence number and folds every 50 updates into a snapshot. Applying a Yjs update twice changes nothing, so retries are always safe.
+3. The published page is a pure function of the CRDT — Publishing compacts the document, exports it on the server and validates it against the section contract (mirrored in pydantic and checked by a snapshot test on both sides) before storing a version. The live page never depends on what a browser claims.
+4. No lock-in, proved by a test — Export renders the page with the same React section components as the live site. In headless Chrome the result is 0.004% of pixels different and makes zero network requests. A round-trip test (publish, export, import, export) gives the same document and images. The importer treats every byte as hostile: zip bombs, “..” paths and scripts posing as JPEGs are refused before anything is stored.
+5. A server that fetches only its own files — Building the zip means downloading images, so the API reads only the site’s own uploads, its own Blob folder or the template library. Any other URL stays a link. The v3 review found this class of SSRF bug in Duplicate, and the fix is now one shared check.
+
+**Versions.**
+- v1 Solo studio (shipped): Auth and demo logins, a dashboard, six templates, the section editor on a Yjs document, publish with ISR, settings.
+- v2 Studio session (shipped): Live co-editing over SSE with teammates’ cursors and selections, invites and roles, version history with restore, a publish diff.
+- v3 Pro (shipped): A Razorpay Pro plan with premium templates, a contact form and site inbox, page views, AI rewrite on Gemini, comments, duplicate a site, email verification.
+- v4 Your domain, your code (shipped): Static export that opens from disk, GitHub push on publish, import with a tested round trip, custom domains through the Vercel Domains API.
+
+**Outcome.** Live at pagecraft.virajdomadia.com. “Try as the creator” or “Try as the collaborator” gives each visitor a private 24-hour copy of a café site to edit, publish and export. 177 API tests and 78 web tests, including the export → import round trip and GitHub and Vercel flows against mocked APIs. Lighthouse scores 100 for accessibility, best practices and SEO on every seeded template.
+
+## Platter — case study
+
+Four-sided food delivery: kitchens within reach, a live rider on your map, dispatch offers, payouts and a group cart on one link. Page: https://virajdomadia.com/projects/platter
+
+**The problem.** A delivery order touches four people: a customer who wants to know where the food is, a kitchen working through a queue, a rider on a phone with patchy signal, and an operator watching it all. Each acts on the same order, often at the same moment. Platter serves one Bengaluru neighbourhood (Koramangala and HSR Layout) and is built so every side sees the same truth and the money always adds up.
+
+**What I built.** A Next.js site with four apps on one FastAPI + Postgres/PostGIS API. Customers see only kitchens that can reach their pin, search by dish, order, pay through Razorpay in test mode, and watch the route draw and the rider move along real streets. Restaurants run a live kitchen board with a menu editor and earnings. Riders use an installable web app: 30-second job offers, GPS sharing, taps that queue offline, and a screen that stays awake during a job. The admin sees every order and rider on one map, reassigns stuck orders, refunds and pays out. A second order from the same kitchen whose drop is near the first one’s route is batched onto the same rider. v4 adds “Order together”: a shared cart on one link where friends add dishes from their own phones, the host pays once, and the link becomes everyone’s tracking page. Eight simulated riders and a kitchen autopilot deliver any order with no human action.
+
+**Key decisions.**
+1. Postgres is the realtime bus — Every status change appends to order_events with a commit-ordered sequence number, and one stream loop serves order, restaurant, rider and admin views over server-sent events. A reconnect replays everything after its Last-Event-ID, so nothing is missed. LISTEN/NOTIFY only wakes the loop up: 18 ms p50 from a rider’s GPS fix to the customer’s map locally, against 565 ms when polling. No separate realtime service, ₹0 per order.
+2. One transition(), under a row lock — placed → accepted → preparing → ready → picked_up → delivered is a role-checked state machine. Every move goes through one function under the order’s row lock and anything else gets a 409. Rider offers resolve with one conditional UPDATE, so an accept racing its own timeout, or two phones accepting, has exactly one winner. Both cases are tested concurrently.
+3. Money that always sums — A delivered order writes ledger entries (the kitchen gets 80% of the food, the rider ₹30 plus ₹8/km, the platform the margin) that add up to what the customer paid. A refund takes a unique row before Razorpay is called, so it happens once, and payouts can’t exceed a balance even when two land at the same moment.
+4. A group cart many phones can write to — Cart lines are rows changed with one atomic upsert (qty = qty + d), never a JSON blob that the last save overwrites. 20 concurrent adds from two phones end at exactly 20. Checkout takes the group row FOR UPDATE, so an add racing checkout is either in the order or gets a clear 409. Members see the tracking page through a separate response model that can’t leak the bill or anyone’s phone number.
+5. ETAs measured, not guessed — Prep time is the kitchen’s own average ± SD over its last 20 orders, and speed is the rider’s own median. Every promise is logged and scored on delivery: the mean error at accept is about 1.8 minutes on the seeded history.
+
+**Versions.**
+- v1 Kitchen (shipped): Kitchens within reach by PostGIS, menus, cart and checkout, the role-checked order state machine, a live map over SSE, simulated riders, four demo logins.
+- v2 Rush (shipped): 30-second rider offers, a three-party ledger, Razorpay refunds and payouts, Web Push, dish search, reorder and ratings.
+- v3 Fleet (shipped): Order batching along a route, measured ETA ranges, LISTEN/NOTIFY wake-ups, a hardened rider web app with an offline tap queue and Idempotency-Key.
+- v4 Order together (shipped): A shared cart on one link: friends add from their own phones, the host pays once, everyone tracks the order.
+
+**Outcome.** Live at platter.virajdomadia.com with one-tap demos for all four sides, kept separate from real users’ orders and money. Over 200 API tests against real PostGIS, including concurrent offers, refunds, payouts and the group cart. A measured latency script and a scored ETA log back up the numbers. Each version went through an independent code, security and UI review before it merged.
