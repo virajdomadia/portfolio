@@ -8,7 +8,7 @@ Viraj Domadia is a frontend-heavy full-stack developer based in Bengaluru, origi
 
 ## Experience
 
-- Software Engineer · Zapigo (2025-10 → present): Own the frontend of zapigo.com: Next.js 16, React 19, TypeScript, Tailwind v4, TanStack Query, Zustand and React Aria, with Vitest + Playwright tests and Sentry monitoring. Built Personal Invites end to end — create and share a digital invitation in under 30 seconds — including its FastAPI + PostgreSQL backend.
+- Software Engineer · Zapigo (2025-10 → present): Part of the team building zapigo.com, working across the frontend and the backend. Frontend in Next.js 16, React 19, TypeScript, Tailwind v4, TanStack Query, Zustand and React Aria, with Vitest + Playwright tests and Sentry monitoring. Did most of the build on Personal Invites — create and share a digital invitation in under 30 seconds — across its Next.js frontend and FastAPI + PostgreSQL backend.
 - IT Executive · Venus Vacations Pvt. Ltd (2024-07 → 2025-11): Ran the company’s IT and hardware. Alongside that, built the company website with a custom booking engine end to end — React front, Node/Express API, MongoDB — taken through internal review, not deployed.
 - Application Development Associate · Accenture (2022-12 → 2023-07): Backup and support engineer on an enterprise client account: monitored NetBackup jobs, handled incidents and restores, and worked to SLAs in a large operations team.
 
@@ -26,10 +26,10 @@ Viraj Domadia is a frontend-heavy full-stack developer based in Bengaluru, origi
 
 ## Projects
 
-- **Tripsmith** (Travel + AI trip planner; v3 live · complete — ai trip planner + bookings): A travel agency’s booking site with an AI trip planner that only quotes the real catalogue — live seats, deposits, Razorpay (test mode), GST invoices, refunds and an owner desk that reads every chat. Live: https://tripsmith.virajdomadia.com · Source: https://github.com/virajdomadia/tripsmith
-- **Frontrow** (Live seat-map ticketing; live): Movie and concert tickets on a live seat map: tap a seat and it is held for ten minutes and greys out for everyone else — Redis holds, transactions, idempotent payments, QR tickets. Live: https://frontrow.virajdomadia.com · Source: https://github.com/virajdomadia/frontrow
-- **Pagecraft** (Co-edited website builder; live): A landing-page editor two people use at the same time — live cursors, conflict-free merges, version history — then one click publishes it to its own subdomain. Live: https://pagecraft.virajdomadia.com · Source: https://github.com/virajdomadia/pagecraft
-- **Platter** (Food delivery + live tracking; live): Customer, restaurant and rider apps on one order state machine — restaurants within a radius, live rider location on the customer’s map, role-checked transitions. Live: https://platter.virajdomadia.com · Source: https://github.com/virajdomadia/platter
+- **Tripsmith** (Travel + AI trip planner; v4 · complete): A travel agency’s booking site with an AI trip planner that can only quote the real catalogue — live seats, deposits, Razorpay, GST invoices, refunds — plus an MCP server so Claude or ChatGPT can plan a trip. Live: https://tripsmith.virajdomadia.com · Source: https://github.com/virajdomadia/tripsmith
+- **Frontrow** (Movie ticketing marketplace; v4 · complete): Movie tickets on a live seat map: a tapped seat is held for ten minutes and greys out for everyone else. Cinemas run shows and the door from an owner console and an Expo app that scans offline. Live: https://frontrow.virajdomadia.com · Source: https://github.com/virajdomadia/frontrow
+- **Pagecraft** (Co-edited website builder; v4 · complete): A one-page website builder on a CRDT document: two people edit at once with live cursors, publish to their own address, and export the site as files that open with no network. Live: https://pagecraft.virajdomadia.com · Source: https://github.com/virajdomadia/pagecraft
+- **Platter** (Food delivery + live tracking; v4 · complete): Food delivery with customer, restaurant, rider and admin apps on one order state machine. Kitchens within reach via PostGIS, the rider moving live on your map, and a group cart on one link. Live: https://platter.virajdomadia.com · Source: https://github.com/virajdomadia/platter
 
 Every project has a live URL and a public repo — open one, then read the code.
 
@@ -93,4 +93,7 @@ Every project has a live URL and a public repo — open one, then read the code.
 
 - [Home](https://virajdomadia.com/)
 - [Tripsmith — project page](https://virajdomadia.com/projects/tripsmith)
+- [Frontrow — project page](https://virajdomadia.com/projects/frontrow)
+- [Pagecraft — project page](https://virajdomadia.com/projects/pagecraft)
+- [Platter — project page](https://virajdomadia.com/projects/platter)
 - [Résumé PDF](https://virajdomadia.com/Viraj-Domadia-Resume.pdf)

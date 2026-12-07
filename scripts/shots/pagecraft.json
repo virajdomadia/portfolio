@@ -1,0 +1,538 @@
+{
+  "base": "https://pagecraft.virajdomadia.com",
+  "logins": {
+    "dash": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "editor": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "theme": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "diff": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "history": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "settings": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "inbox": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "typing": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ],
+    "publish": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Try as the creator')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "text=Your sites",
+        "ms": 45000
+      }
+    ]
+  },
+  "images": [
+    {
+      "name": "landing",
+      "path": "/",
+      "wait": 3000,
+      "steps": [
+        {
+          "do": "scroll",
+          "y": 300
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ]
+    },
+    {
+      "name": "dashboard",
+      "path": "/sites",
+      "as": "dash",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "wait",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "name": "editor",
+      "path": "/sites",
+      "as": "editor",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Edit') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Publish')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Hero'):has-text('Split')"
+        },
+        {
+          "do": "wait",
+          "ms": 1200
+        }
+      ]
+    },
+    {
+      "name": "theme",
+      "path": "/sites",
+      "as": "theme",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Edit') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Publish')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Midnight')"
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Playfair Display')"
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Round')"
+        },
+        {
+          "do": "wait",
+          "ms": 3500
+        }
+      ]
+    },
+    {
+      "name": "publish-diff",
+      "path": "/sites",
+      "as": "diff",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Edit') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Publish')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Publish') >> nth=-1"
+        },
+        {
+          "do": "wait",
+          "ms": 1200
+        },
+        {
+          "do": "click",
+          "sel": "button:text-is('Publish') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Keep editing')"
+        },
+        {
+          "do": "wait",
+          "ms": 800
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Keep editing')"
+        },
+        {
+          "do": "wait",
+          "ms": 500
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Midnight')"
+        },
+        {
+          "do": "click",
+          "sel": "h1"
+        },
+        {
+          "do": "press",
+          "key": "Control+A"
+        },
+        {
+          "do": "type",
+          "sel": "h1",
+          "text": "Filter coffee, brewed slowly."
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Publish changes')"
+        },
+        {
+          "do": "wait",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "name": "history",
+      "path": "/sites",
+      "as": "history",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Edit') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Publish')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Publish') >> nth=-1"
+        },
+        {
+          "do": "wait",
+          "ms": 1200
+        },
+        {
+          "do": "click",
+          "sel": "button:text-is('Publish') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Keep editing')"
+        },
+        {
+          "do": "wait",
+          "ms": 800
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Keep editing')"
+        },
+        {
+          "do": "wait",
+          "ms": 500
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Blush')"
+        },
+        {
+          "do": "click",
+          "sel": "h1"
+        },
+        {
+          "do": "press",
+          "key": "Control+A"
+        },
+        {
+          "do": "type",
+          "sel": "h1",
+          "text": "Filter coffee, brewed slowly."
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button[aria-label='Version history']"
+        },
+        {
+          "do": "wait",
+          "ms": 2000
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "path": "/sites",
+      "as": "settings",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Settings')"
+        },
+        {
+          "do": "waitFor",
+          "sel": "text=Download zip"
+        },
+        {
+          "do": "click",
+          "sel": "a:has-text('People')"
+        },
+        {
+          "do": "wait",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "name": "inbox",
+      "path": "/sites",
+      "as": "inbox",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Inbox')"
+        },
+        {
+          "do": "waitFor",
+          "sel": "text=Kavya Rao"
+        },
+        {
+          "do": "wait",
+          "ms": 1000
+        }
+      ]
+    },
+    {
+      "name": "published-kaapi",
+      "path": "/s/kaapi-corner",
+      "wait": 3500
+    },
+    {
+      "name": "published-loop",
+      "path": "/s/loop-studio",
+      "wait": 3500
+    }
+  ],
+  "clips": [
+    {
+      "name": "edit-headline",
+      "path": "/sites",
+      "as": "typing",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "wait",
+          "ms": 600
+        },
+        {
+          "do": "click",
+          "sel": "h1"
+        },
+        {
+          "do": "press",
+          "key": "Control+A"
+        },
+        {
+          "do": "type",
+          "sel": "h1",
+          "text": "Filter coffee, brewed slowly."
+        },
+        {
+          "do": "wait",
+          "ms": 1800
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Centered')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ],
+      "seconds": 9,
+      "setup": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Edit') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Publish')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ]
+    },
+    {
+      "name": "publish",
+      "path": "/sites",
+      "as": "publish",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "button:has-text('Publish') >> nth=-1"
+        },
+        {
+          "do": "wait",
+          "ms": 2000
+        },
+        {
+          "do": "click",
+          "sel": "button:text-is('Publish') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Keep editing')"
+        },
+        {
+          "do": "wait",
+          "ms": 3500
+        }
+      ],
+      "seconds": 10,
+      "setup": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Edit') >> nth=-1"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Publish')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ]
+    }
+  ]
+}
