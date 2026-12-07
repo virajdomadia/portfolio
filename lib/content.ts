@@ -38,7 +38,7 @@ export const content: Content = {
   },
   experience: [
     { year: '2025', period: '→ now', title: 'Software Engineer · Zapigo', org: 'Zapigo', orgUrl: 'https://zapigo.com', start: '2025-10', end: null,
-      desc: 'Part of the team building zapigo.com, working across the frontend and the backend. Frontend in Next.js 16, React 19, TypeScript, Tailwind v4, TanStack Query, Zustand and React Aria, with Vitest + Playwright tests and Sentry monitoring. Built Personal Invites end to end — create and share a digital invitation in under 30 seconds — including its FastAPI + PostgreSQL backend.',
+      desc: 'Part of the team building zapigo.com, working across the frontend and the backend. Frontend in Next.js 16, React 19, TypeScript, Tailwind v4, TanStack Query, Zustand and React Aria, with Vitest + Playwright tests and Sentry monitoring. Did most of the build on Personal Invites — create and share a digital invitation in under 30 seconds — across its Next.js frontend and FastAPI + PostgreSQL backend.',
       chips: ['Next.js 16', 'TypeScript', 'Tailwind v4', 'TanStack Query', 'FastAPI', 'PostgreSQL'], kind: 'job' },
     { year: '2024', period: '– 2025', title: 'IT Executive · Venus Vacations Pvt. Ltd', org: 'Venus Vacations Pvt. Ltd', start: '2024-07', end: '2025-11',
       desc: 'Ran the company’s IT and hardware. Alongside that, built the company website with a custom booking engine end to end — React front, Node/Express API, MongoDB — taken through internal review, not deployed.',
