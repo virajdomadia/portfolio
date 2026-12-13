@@ -26,6 +26,7 @@ WEB=(tripsmith frontrow pagecraft platter)
 API=(tripsmith-api frontrow-api pagecraft-api platter-api)
 
 # Self-declared bots: search engines, AI crawlers, SEO tools, archivers, link previewers, scrapers.
+# Never add okhttp or java/: Frontrow's Android app sends okhttp as its user agent.
 BOTS='(?i)(bot|crawl|spider|slurp|scrap|archiver|facebookexternalhit|meta-externalagent|embedly|bytespider|ahrefs|semrush|python-requests|python-urllib|aiohttp|go-http-client|headless|phantomjs|wget|httrack)'
 # The deploy workflows' smoke test identifies itself with this user agent (curl -A).
 SMOKE_UA='virajdomadia-deploy-smoke'
