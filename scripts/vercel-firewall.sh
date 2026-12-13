@@ -10,7 +10,8 @@
 #
 # Web projects:  Bot Protection = challenge (non-browser clients), AI Bots = deny,
 #                custom rule "Block bots and crawlers" = deny by user agent,
-#                custom rule "Deploy smoke test" = bypass for the deploy workflow's own check.
+#                custom rule "Allow deploy smoke test and cache refresh" = bypass for the deploy
+#                workflow's smoke test and for the API's POST to the web's revalidate route.
 # API projects:  AI Bots = deny, "Block bots and crawlers" = deny by user agent.
 #                No Bot Protection challenge here: the web servers, the deploy smoke tests and AI
 #                assistants calling Tripsmith's MCP are all non-browser clients and would be blocked.
@@ -33,9 +34,15 @@ block_rule() {
 
 for p in "${WEB[@]}"; do
   echo "== $p (web)"
-  "${VC[@]}" firewall rules add "Deploy smoke test" --project "$p" \
+  # Bot Protection would challenge two server-to-server callers; let them through, and only them:
+  # the deploy workflow's smoke test, and the API telling the web to refresh a page after an edit
+  # (POST /revalidate or /api/revalidate, which checks its own secret).
+  "${VC[@]}" firewall rules add "Allow deploy smoke test and cache refresh" --project "$p" \
     --condition "{\"type\":\"user_agent\",\"op\":\"eq\",\"value\":\"$SMOKE_UA\"}" \
     --condition '{"type":"path","op":"inc","value":["/","/api/health"]}' \
+    --or \
+    --condition '{"type":"method","op":"eq","value":"POST"}' \
+    --condition '{"type":"path","op":"inc","value":["/revalidate","/api/revalidate"]}' \
     --action bypass --yes
   block_rule "$p"
   "${VC[@]}" firewall managed-rulesets update bot-protection --action challenge --project "$p" --yes
