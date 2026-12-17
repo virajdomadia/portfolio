@@ -12,7 +12,7 @@ export function homeOgText() {
   const { person, marquee } = content
   return {
     eyebrow: `${person.role} · ${person.city}`.toUpperCase(),
-    stack: `${marquee.stack.slice(0, 5).join(' · ')} — open to full-time & freelance`,
+    stack: `${marquee.stack.slice(0, 5).join(' · ')} — open to full-time roles`,
   }
 }
 

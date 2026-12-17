@@ -55,8 +55,8 @@ describe('project JSON-LD', () => {
 describe('home OG image text', () => {
   it('comes from content: role and current city, the real stack, no stale Mumbai or MongoDB-first line', () => {
     const t = homeOgText()
-    expect(t.eyebrow).toBe('FRONTEND-HEAVY FULL-STACK DEVELOPER · BENGALURU')
-    expect(t.stack).toBe(`${content.marquee.stack.slice(0, 5).join(' · ')} — open to full-time & freelance`)
+    expect(t.eyebrow).toBe('FULL-STACK DEVELOPER · BENGALURU')
+    expect(t.stack).toBe(`${content.marquee.stack.slice(0, 5).join(' · ')} — open to full-time roles`)
     expect(JSON.stringify(t)).not.toMatch(/Mumbai/i)
   })
 })
