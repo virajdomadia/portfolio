@@ -6,7 +6,7 @@ export function llmsText(c, site, guides = []) {
   const pages = c.projects.filter((pr) => pr.detail).map((pr) => `- [${pr.title} — project page](${site}/projects/${pr.slug})`)
   return [
   `# ${p.name}`, '',
-  `> ${p.role} in ${p.city}, ${p.country}. Open to full-time roles, on-site in ${p.city} or remote.`, '',
+  `> ${p.role} in ${p.city}, ${p.country}. Open to full-time roles (freelance projects welcome), on-site in ${p.city} or remote.`, '',
   '## About', '', p.bio, '',
   '## Experience', '',
   ...c.experience.map((e) => `- ${e.title} (${e.start} → ${e.end ?? 'present'}): ${e.desc}${e.extra ? ' ' + e.extra : ''}`), '',
