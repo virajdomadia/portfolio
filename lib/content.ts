@@ -12,7 +12,7 @@ export const content: Content = {
     role: 'Full-stack developer', roleShort: 'Full-stack developer', jobTitle: 'Software Engineer',
     city: 'Bengaluru', region: 'Karnataka', country: 'India', countryCode: 'IN', origin: 'Mumbai', tz: 'IST (UTC+5:30)',
     email: 'virajdomadia6@gmail.com', phone: '+918828091294', phoneDisplay: '+91 88280 91294',
-    github: GH, linkedin: LI, resume: '/Viraj-Domadia-Resume.pdf', available: 'Available · 2026',
+    github: GH, linkedin: LI, resume: '/Viraj-Domadia-Resume.pdf', available: 'Available now',
     languages: ['English', 'Hindi', 'Gujarati'],
     bio: 'Viraj Domadia is a full-stack developer based in Bengaluru, originally from Mumbai. He works with React, Next.js, TypeScript, Node.js, Express, FastAPI, PostgreSQL and MongoDB. He builds the client, the server and the data layer as one product, and has four full-stack products live, from Tripsmith to Platter. He is completing an online MCA at Amity University (2025–2027) and is open to full-time roles (freelance projects welcome), on-site in Bengaluru or remote.',
     employer: { name: 'Zapigo', url: 'https://zapigo.com' },
