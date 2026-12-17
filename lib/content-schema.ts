@@ -33,7 +33,7 @@ export const ProjectSchema = z.object({
   resume: z.array(z.string().min(40).max(260)).length(2),
 })
 export const ToolSchema = z.object({
-  key: z.string(), name: z.string(), layer: LayerSchema, years: z.number().int().min(1).max(3), brand: z.string().regex(/^#[0-9A-F]{6}$/i),
+  key: z.string(), name: z.string(), layer: LayerSchema, years: z.number().int().min(0).max(3), brand: z.string().regex(/^#[0-9A-F]{6}$/i),
 })
 export const ExperienceSchema = z.object({
   year: z.string(), period: z.string(), title: z.string(), org: z.string(), orgUrl: z.string().url().optional(),

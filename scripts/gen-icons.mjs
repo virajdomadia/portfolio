@@ -7,7 +7,8 @@ const toolsBlock = src.slice(src.indexOf('tools: ['), src.indexOf('],', src.inde
 const keys = [...toolsBlock.matchAll(/key: '([a-z0-9]+)'/g)].map((m) => m[1])
 const custom = JSON.parse(fs.readFileSync(new URL('./icons-custom.json', import.meta.url), 'utf8'))
 // keys renamed upstream (css3 → css): keep the mark the approved mockup used
-const legacy = JSON.parse(fs.readFileSync(new URL('../../mockups/icons/icons.json', import.meta.url), 'utf8'))
+const legacyUrl = new URL('../../mockups/icons/icons.json', import.meta.url)
+const legacy = fs.existsSync(legacyUrl) ? JSON.parse(fs.readFileSync(legacyUrl, 'utf8')) : {}
 const out = {}
 for (const k of keys) {
   const icon = si['si' + k.charAt(0).toUpperCase() + k.slice(1)]

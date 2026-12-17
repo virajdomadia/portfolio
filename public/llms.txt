@@ -19,10 +19,10 @@ Viraj Domadia is a full-stack developer based in Bengaluru, originally from Mumb
 
 ## Stack
 
-- Client: React (2 yrs), Next.js (2 yrs), TypeScript (1 yr), JavaScript (2 yrs), Tailwind CSS (2 yrs), HTML5 (2 yrs), CSS3 (2 yrs), TanStack Query (1 yr), Zustand (1 yr), Framer Motion (1 yr)
-- Server: Node.js (2 yrs), Express (2 yrs), FastAPI (1 yr), Socket.io (1 yr), JWT (2 yrs)
-- Data: MongoDB (2 yrs), Mongoose (2 yrs), PostgreSQL (1 yr), Prisma (1 yr), Firebase (1 yr), Cloudinary (1 yr)
-- Tooling: Git (2 yrs), GitHub (2 yrs), Docker (1 yr), Vercel (2 yrs), Postman (2 yrs), Figma (1 yr), Vitest (1 yr), Playwright (1 yr), Sentry (1 yr)
+- Client: React (2 yrs), Next.js (2 yrs), TypeScript (1 yr), JavaScript (2 yrs), Tailwind CSS (2 yrs), TanStack Query (1 yr), Zustand (1 yr), React Native (Expo) (0 yr), Yjs (0 yr)
+- Server: Node.js (2 yrs), Express (2 yrs), Python (1 yr), FastAPI (1 yr), Gemini tool calling (0 yr), MCP (0 yr), Razorpay (0 yr)
+- Data: PostgreSQL (1 yr), PostGIS (0 yr), Redis (0 yr), SQLAlchemy (1 yr), MongoDB (2 yrs), Prisma (1 yr)
+- Tooling: Git (2 yrs), GitHub Actions (0 yr), Docker (1 yr), Vercel (2 yrs), pytest (1 yr), Vitest (1 yr), Playwright (1 yr), Sentry (1 yr)
 
 ## Projects
 
