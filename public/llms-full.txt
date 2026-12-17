@@ -1,10 +1,10 @@
 # Viraj Domadia
 
-> Full-stack developer in Bengaluru, India. Open to full-time roles, on-site in Bengaluru or remote.
+> Full-stack developer in Bengaluru, India. Open to full-time roles (freelance projects welcome), on-site in Bengaluru or remote.
 
 ## About
 
-Viraj Domadia is a full-stack developer based in Bengaluru, originally from Mumbai. He works with React, Next.js, TypeScript, Node.js, Express, FastAPI, PostgreSQL and MongoDB. He builds the client, the server and the data layer as one product, and has four full-stack products live, from Tripsmith to Platter. He is completing an online MCA at Amity University (2025–2027) and is open to full-time roles, on-site in Bengaluru or remote.
+Viraj Domadia is a full-stack developer based in Bengaluru, originally from Mumbai. He works with React, Next.js, TypeScript, Node.js, Express, FastAPI, PostgreSQL and MongoDB. He builds the client, the server and the data layer as one product, and has four full-stack products live, from Tripsmith to Platter. He is completing an online MCA at Amity University (2025–2027) and is open to full-time roles (freelance projects welcome), on-site in Bengaluru or remote.
 
 ## Experience
 
@@ -35,7 +35,7 @@ Every project has a live URL and a public repo — open one, then read the code.
 
 ## FAQ
 
-**Is Viraj Domadia available for work?** Yes — open to full-time full-stack roles, in Bengaluru or remote. Replies within a day.
+**Is Viraj Domadia available for work?** Yes — open to full-time full-stack roles in Bengaluru or remote, and freelance projects are welcome. Replies within a day.
 
 **What does Viraj build with?** React and Next.js with TypeScript on the client; Node/Express and FastAPI APIs; PostgreSQL and MongoDB.
 
