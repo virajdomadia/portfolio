@@ -1,0 +1,269 @@
+{
+  "base": "https://platter.virajdomadia.com",
+  "logins": {
+    "customer": [
+      {
+        "do": "goto",
+        "path": "/sign-in"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Customer')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "button:has-text('Sign out')",
+        "ms": 90000
+      },
+      {
+        "do": "wait",
+        "ms": 1500
+      }
+    ],
+    "restaurant": [
+      {
+        "do": "goto",
+        "path": "/sign-in"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Restaurant')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "a[href='/restaurant/menu']",
+        "ms": 90000
+      },
+      {
+        "do": "wait",
+        "ms": 1500
+      }
+    ],
+    "admin": [
+      {
+        "do": "goto",
+        "path": "/sign-in"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Admin')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "a[href='/admin/payouts']",
+        "ms": 90000
+      },
+      {
+        "do": "wait",
+        "ms": 1500
+      }
+    ],
+    "rider": [
+      {
+        "do": "goto",
+        "path": "/sign-in"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Rider')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "button:has-text('Sign out')",
+        "ms": 90000
+      },
+      {
+        "do": "wait",
+        "ms": 1500
+      }
+    ]
+  },
+  "images": [
+    {
+      "name": "home",
+      "path": "/",
+      "as": "customer",
+      "wait": 7000
+    },
+    {
+      "name": "menu",
+      "path": "/r/dosa-camp",
+      "as": "customer",
+      "wait": 4000
+    },
+    {
+      "name": "cart",
+      "path": "/r/dosa-camp",
+      "as": "customer",
+      "wait": 3000,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "button:has-text('+') >> nth=0"
+        },
+        {
+          "do": "wait",
+          "ms": 800
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('+') >> nth=3"
+        },
+        {
+          "do": "wait",
+          "ms": 800
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('View cart')"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Order together')"
+        },
+        {
+          "do": "wait",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "name": "order-together",
+      "path": "/r/dosa-camp",
+      "as": "customer",
+      "wait": 3000,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "button:has-text('+') >> nth=0"
+        },
+        {
+          "do": "wait",
+          "ms": 800
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('+') >> nth=3"
+        },
+        {
+          "do": "wait",
+          "ms": 800
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('View cart')"
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Order together')"
+        },
+        {
+          "do": "waitFor",
+          "sel": "button:has-text('Copy link')",
+          "ms": 60000
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ]
+    },
+    {
+      "name": "tracking",
+      "path": "/orders",
+      "as": "customer",
+      "wait": 2000,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Track')"
+        },
+        {
+          "do": "waitFor",
+          "sel": "text=Cash on delivery"
+        },
+        {
+          "do": "wait",
+          "ms": 16000
+        }
+      ]
+    },
+    {
+      "name": "kitchen-board",
+      "path": "/restaurant",
+      "as": "restaurant",
+      "wait": 10000,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "button:has-text('Not now')"
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Got it')"
+        },
+        {
+          "do": "wait",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "name": "rider-app",
+      "path": "/rider",
+      "as": "rider",
+      "wait": 10000,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "button:has-text('Got it')"
+        },
+        {
+          "do": "wait",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "name": "admin-map",
+      "path": "/admin",
+      "as": "admin",
+      "wait": 12000
+    },
+    {
+      "name": "admin-payouts",
+      "path": "/admin/payouts",
+      "as": "admin",
+      "wait": 8000
+    }
+  ],
+  "clips": [
+    {
+      "name": "rider-live",
+      "path": "/orders",
+      "as": "customer",
+      "wait": 2000,
+      "seconds": 10,
+      "setup": [
+        {
+          "do": "click",
+          "sel": "a:has-text('Track')"
+        },
+        {
+          "do": "waitFor",
+          "sel": "text=Cash on delivery"
+        },
+        {
+          "do": "wait",
+          "ms": 16000
+        }
+      ],
+      "steps": [
+        {
+          "do": "wait",
+          "ms": 10500
+        }
+      ]
+    }
+  ]
+}

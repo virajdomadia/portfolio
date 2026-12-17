@@ -34,11 +34,11 @@ describe('detail schema', () => {
 })
 
 describe('project helpers', () => {
-  it('only Tripsmith has a detail page, straight from content', () => {
+  it('every project has a detail page, straight from content', () => {
     expect(allProjects()).toHaveLength(4)
-    expect(detailProjects().map((p) => p.slug)).toEqual(['tripsmith'])
-    expect(getDetailProject('tripsmith')?.detail).toBe(content.projects.find((p) => p.slug === 'tripsmith')?.detail)
-    expect(getDetailProject('frontrow')).toBeUndefined()
+    expect(detailProjects().map((p) => p.slug)).toEqual(['tripsmith', 'frontrow', 'pagecraft', 'platter'])
+    expect(getDetailProject('frontrow')?.detail).toBe(content.projects.find((p) => p.slug === 'frontrow')?.detail)
+    expect(getDetailProject('offcut')).toBeUndefined()
   })
   it('every media file a detail block names is committed under public/', () => {
     const paths = detailProjects().flatMap((p) => p.detail.media.flatMap((m) => (m.kind === 'image' ? [m.src] : [m.webm, m.mp4, m.poster])))

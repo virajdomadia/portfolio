@@ -1,0 +1,213 @@
+{
+  "base": "https://frontrow.virajdomadia.com",
+  "logins": {
+    "customer": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Demo customer')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "header button:has-text('Sign out')"
+      }
+    ],
+    "owner": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Demo theatre owner')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "a[href='/owner/today']"
+      }
+    ],
+    "staff": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "sel": "button:has-text('Demo Frontrow staff')"
+      },
+      {
+        "do": "waitFor",
+        "sel": "a[href='/staff/marketplace']"
+      }
+    ]
+  },
+  "images": [
+    {
+      "name": "home",
+      "path": "/",
+      "wait": 3500
+    },
+    {
+      "name": "movie",
+      "path": "/movies/ramayana-part-1",
+      "as": "customer",
+      "wait": 3000
+    },
+    {
+      "name": "showtimes",
+      "path": "/movies/ramayana-part-1/shows?language=Hindi&format=2D",
+      "as": "customer",
+      "wait": 3000
+    },
+    {
+      "name": "seat-map",
+      "path": "/movies/ramayana-part-1/shows?language=Hindi&format=2D",
+      "as": "customer",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a[aria-label^='7:30 PM, Screen 1']"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button:text-is('3')"
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Select 3 seats')"
+        },
+        {
+          "do": "wait",
+          "ms": 800
+        },
+        {
+          "do": "click",
+          "sel": "rect[aria-label^='I12,']"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ]
+    },
+    {
+      "name": "ticket",
+      "path": "/my-tickets",
+      "as": "customer",
+      "wait": 2500,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "a[href^='/tickets/'] >> nth=0"
+        },
+        {
+          "do": "wait",
+          "ms": 3500
+        }
+      ]
+    },
+    {
+      "name": "owner-today",
+      "path": "/owner/today",
+      "as": "owner",
+      "wait": 3500
+    },
+    {
+      "name": "owner-reports",
+      "path": "/owner/reports",
+      "as": "owner",
+      "wait": 3000
+    },
+    {
+      "name": "owner-payouts",
+      "path": "/owner/payouts",
+      "as": "owner",
+      "wait": 3000
+    },
+    {
+      "name": "staff-marketplace",
+      "path": "/staff/marketplace",
+      "as": "staff",
+      "wait": 3000,
+      "steps": [
+        {
+          "do": "click",
+          "sel": "button:has-text('Last 30 days'), a:has-text('Last 30 days')"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "name": "seat-hold",
+      "path": "/movies/ramayana-part-1/shows?language=Hindi&format=2D",
+      "as": "customer",
+      "wait": 2500,
+      "seconds": 9,
+      "setup": [
+        {
+          "do": "click",
+          "sel": "a[aria-label^='7:30 PM, Screen 1']"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        },
+        {
+          "do": "click",
+          "sel": "button[role=radio]:text-is('4')"
+        },
+        {
+          "do": "click",
+          "sel": "button:has-text('Select 4 seats')"
+        },
+        {
+          "do": "wait",
+          "ms": 1500
+        }
+      ],
+      "steps": [
+        {
+          "do": "wait",
+          "ms": 500
+        },
+        {
+          "do": "hover",
+          "sel": "rect[aria-label^='C3,']"
+        },
+        {
+          "do": "wait",
+          "ms": 600
+        },
+        {
+          "do": "click",
+          "sel": "rect[aria-label^='C3,']"
+        },
+        {
+          "do": "wait",
+          "ms": 2000
+        },
+        {
+          "do": "click",
+          "sel": "rect[aria-label^='C14,']"
+        },
+        {
+          "do": "wait",
+          "ms": 2500
+        }
+      ]
+    }
+  ]
+}

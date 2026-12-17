@@ -29,6 +29,8 @@ export const DetailSchema = z.object({
 export const ProjectSchema = z.object({
   slug: z.string(), title: z.string(), category: z.string(), status: z.string(), blurb: z.string().max(220), stack: z.array(z.string()).min(1),
   live: z.string().url(), repo: z.string().url(), image: z.string().startsWith('/images/'), detail: DetailSchema.optional(),
+  /** Two short lines for the PDF résumé (scripts/gen-resume.mjs). */
+  resume: z.array(z.string().min(40).max(260)).length(2),
 })
 export const ToolSchema = z.object({
   key: z.string(), name: z.string(), layer: LayerSchema, years: z.number().int().min(1).max(3), brand: z.string().regex(/^#[0-9A-F]{6}$/i),
@@ -60,6 +62,7 @@ export const ContentSchema = z.object({
   faq: z.array(z.object({ q: z.string(), a: z.string() })).length(4),
   seo: z.object({ siteName: z.string(), title: z.string().max(70), description: z.string().max(160), keywords: z.array(z.string()).min(5), sameAs: z.array(z.string().url()).min(2) }),
   footer: z.object({ tech: z.string() }),
+  resume: z.object({ summary: z.string().min(100).max(520), skills: z.array(z.object({ label: z.string(), items: z.array(z.string()).min(3) })).min(3).max(5) }),
 })
 export type Content = z.infer<typeof ContentSchema>
 export type Project = z.infer<typeof ProjectSchema>
