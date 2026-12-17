@@ -24,7 +24,7 @@
 .aside { display: grid; gap: 20px; padding-top: 6px; }
 .box { border: 1px solid var(--line); padding: 18px 20px; transition: border-color .9s; }
 .box :global(.mono) { margin: 0 0 6px; display: block; }
-.big { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -.02em; line-height: 1; word-break: break-all; margin: 0; }
+.big { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: clamp(17px, 1.75vw, 26px); letter-spacing: -.02em; line-height: 1.1; overflow-wrap: anywhere; margin: 0; }
 .big a { border-bottom: 2px solid var(--acc-2); }
 .soc { display: grid; }
 .soc a { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding: 10px 0; font-weight: 500; transition: color .2s; }
