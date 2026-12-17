@@ -91,7 +91,7 @@ li::marker { content: "▪  "; color: var(--acc); font-size: 7pt; }
 .foot { position: absolute; left: 13mm; right: 13mm; bottom: 6.5mm; display: flex; justify-content: space-between; font: 500 6.6pt/1 Mono, monospace; color: var(--muted); letter-spacing: .05em; }
 </style></head><body><div class="page">
   <div class="top">
-    <div class="row"><h1>${esc(p.first)} <b>${esc(p.last)}</b></h1><span class="badge">Open to full-time &amp; freelance</span></div>
+    <div class="row"><h1>${esc(p.first)} <b>${esc(p.last)}</b></h1><span class="badge">Open to full-time roles</span></div>
     <p class="role">${esc(p.role)} <span>· ${esc(p.city)}, ${esc(p.country)} · on-site or remote</span></p>
     <p class="contact">${contact}</p>
   </div>

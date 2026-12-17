@@ -9,16 +9,16 @@ const LI = 'https://www.linkedin.com/in/viraj-domadia-6b89751b5'
 export const content: Content = {
   person: {
     name: 'Viraj Domadia', first: 'Viraj', last: 'Domadia',
-    role: 'Frontend-heavy full-stack developer', roleShort: 'Full-stack developer', jobTitle: 'Software Engineer',
+    role: 'Full-stack developer', roleShort: 'Full-stack developer', jobTitle: 'Software Engineer',
     city: 'Bengaluru', region: 'Karnataka', country: 'India', countryCode: 'IN', origin: 'Mumbai', tz: 'IST (UTC+5:30)',
     email: 'virajdomadia6@gmail.com', phone: '+918828091294', phoneDisplay: '+91 88280 91294',
     github: GH, linkedin: LI, resume: '/Viraj-Domadia-Resume.pdf', available: 'Available · 2026',
     languages: ['English', 'Hindi', 'Gujarati'],
-    bio: 'Viraj Domadia is a frontend-heavy full-stack developer based in Bengaluru, originally from Mumbai. He works with React, Next.js, TypeScript, Node.js, Express, FastAPI, PostgreSQL and MongoDB. He builds the client, the server and the data layer as one product, and has four full-stack products live, from Tripsmith to Platter. He is completing an online MCA at Amity University (2025–2027) and is open to full-time and freelance work, on-site in Bengaluru or remote.',
+    bio: 'Viraj Domadia is a full-stack developer based in Bengaluru, originally from Mumbai. He works with React, Next.js, TypeScript, Node.js, Express, FastAPI, PostgreSQL and MongoDB. He builds the client, the server and the data layer as one product, and has four full-stack products live, from Tripsmith to Platter. He is completing an online MCA at Amity University (2025–2027) and is open to full-time roles, on-site in Bengaluru or remote.',
     employer: { name: 'Zapigo', url: 'https://zapigo.com' },
   },
   hero: {
-    eyebrow: ['Frontend-heavy full-stack developer', 'Bengaluru, IN', 'Open to full-time & freelance'],
+    eyebrow: ['Full-stack developer', 'Bengaluru, IN', 'Open to full-time roles'],
     lede: 'I build the client, the server and the data layer — React, Next.js, Node, Postgres and Mongo — and ship them as products. Four are live below.',
     corners: ['Viraj Domadia', 'Bengaluru · IST', 'React · Next · Node', 'Building since 2024'],
     stats: [{ n: '2+', label: 'years building' }, { n: '4', label: 'products live' }, { n: '30', label: 'tools in the stack' }],
@@ -26,7 +26,7 @@ export const content: Content = {
   },
   marquee: {
     stack: ['React', 'Next.js', 'TypeScript', 'Node', 'Express', 'FastAPI', 'PostgreSQL', 'MongoDB', 'Tailwind'],
-    b: ['Four products live', 'Code on GitHub', 'Bengaluru · IST', 'Open to full-time & freelance', 'Frontend-heavy full-stack'],
+    b: ['Four products live', 'Code on GitHub', 'Bengaluru · IST', 'Open to full-time roles', 'Full-stack: client, server, data'],
   },
   about: {
     quote: 'I build the client, the server and the data layer as one product. I like code a reviewer can read in one sitting.',
@@ -271,25 +271,25 @@ export const content: Content = {
     heading: 'Tell me what', headingBold: 'you’re building.',
     lead: 'A role, a project, a question — a few lines is enough. I reply within a day, usually with questions of my own.',
     intents: [{ value: 'role', label: 'Hiring for a role' }, { value: 'project', label: 'A freelance project' }, { value: 'hi', label: 'Just saying hi' }],
-    practical: ['Bengaluru, India · IST (UTC+5:30)', 'Open to full-time, freelance, remote', 'Replies within 24h'],
+    practical: ['Bengaluru, India · IST (UTC+5:30)', 'Open to full-time roles, on-site or remote', 'Replies within 24h'],
     sentTitle: 'Sent.', sentBody: 'Thanks — I’ll get back to you within a day. Meanwhile, my code is on GitHub.',
   },
   faq: [
-    { q: 'Is Viraj Domadia available for work?', a: 'Yes — open to full-time roles and freelance projects, in Bengaluru or remote. Replies within a day.' },
+    { q: 'Is Viraj Domadia available for work?', a: 'Yes — open to full-time full-stack roles, in Bengaluru or remote. Replies within a day.' },
     { q: 'What does Viraj build with?', a: 'React and Next.js with TypeScript on the client; Node/Express and FastAPI APIs; PostgreSQL and MongoDB.' },
     { q: 'Where is Viraj based?', a: 'Bengaluru, India (IST, UTC+5:30); originally from Mumbai. Works with remote teams across time zones.' },
     { q: 'How do I contact Viraj?', a: 'The form on this page, email virajdomadia6@gmail.com, or call +91 88280 91294.' },
   ],
   seo: {
     siteName: 'Viraj Domadia',
-    title: 'Viraj Domadia — Frontend-heavy full-stack developer, Bengaluru',
-    description: 'Frontend-heavy full-stack developer in Bengaluru — React, Next.js, TypeScript, Node, FastAPI, Postgres, MongoDB. Open to work.',
-    keywords: ['Viraj Domadia', 'frontend heavy full stack developer', 'full stack developer Bengaluru', 'react developer Bengaluru', 'Next.js developer Bangalore', 'full stack developer Mumbai', 'MERN developer India', 'freelance web developer Bengaluru'],
+    title: 'Viraj Domadia — Full-stack developer, Bengaluru',
+    description: 'Full-stack developer in Bengaluru — React, Next.js, TypeScript, Node, FastAPI, Postgres, MongoDB. Open to work.',
+    keywords: ['Viraj Domadia', 'full stack developer Bengaluru', 'react developer Bengaluru', 'Next.js developer Bangalore', 'full stack developer Mumbai', 'MERN developer India', 'freelance web developer Bengaluru'],
     sameAs: [GH, LI],
   },
   footer: { tech: 'Next.js · Tailwind · TypeScript' },
   resume: {
-    summary: 'Frontend-heavy full-stack developer who ships whole products: React, Next.js and TypeScript on the client, FastAPI and Node on the server, PostgreSQL underneath. Designed, built and deployed four full-stack products solo, from v1 to v4: payments, realtime, concurrency, offline and AI. Each one is live with a public repo, CI tests and an independent review before every merge. Currently a software engineer at Zapigo.',
+    summary: 'Full-stack developer who ships whole products: React, Next.js and TypeScript on the client, FastAPI and Node on the server, PostgreSQL underneath. Designed, built and deployed four full-stack products solo, from v1 to v4: payments, realtime, concurrency, offline and AI. Each one is live with a public repo, CI tests and an independent review before every merge. Currently a software engineer at Zapigo.',
     skills: [
       { label: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'TanStack Query', 'Zustand', 'React Native (Expo)', 'Yjs'] },
       { label: 'Backend', items: ['Python (FastAPI)', 'Node.js', 'Express', 'REST', 'OpenAPI', 'Server-sent events', 'MCP', 'Razorpay'] },
