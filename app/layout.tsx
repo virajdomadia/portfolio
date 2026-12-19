@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import localFont from 'next/font/local'
-import { Analytics } from '@vercel/analytics/next'
 import ScrollDriver from '@/components/ScrollDriver'
 import Nav from '@/components/Nav'
 import ProgressBar from '@/components/ProgressBar'
+import { Metrics } from '@/components/Metrics'
 import { content } from '@/lib/content'
 import { siteUrl } from '@/lib/site'
 import './globals.css'
@@ -58,8 +58,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ProgressBar />
         <Nav />
         {children}
-        {/* the script is served by Vercel at /_vercel/insights; elsewhere (CI, local prod) it would 404 */}
-        {process.env.VERCEL && <Analytics />}
+        {/* the scripts are served by Vercel under /_vercel; elsewhere (CI, local prod) they would 404 */}
+        {process.env.VERCEL && <Metrics />}
       </body>
     </html>
   )
