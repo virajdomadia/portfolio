@@ -27,7 +27,8 @@ API=(tripsmith-api frontrow-api pagecraft-api platter-api)
 
 # Self-declared bots: search engines, AI crawlers, SEO tools, archivers, link previewers, scrapers.
 # Never add okhttp or java/: Frontrow's Android app sends okhttp as its user agent.
-BOTS='(?i)(bot|crawl|spider|slurp|scrap|archiver|facebookexternalhit|meta-externalagent|embedly|bytespider|ahrefs|semrush|python-requests|python-urllib|aiohttp|go-http-client|headless|phantomjs|wget|httrack)'
+# No (?i): Vercel refuses inline flags, so both cases are spelled out.
+BOTS='([Bb][Oo][Tt]|[Cc]rawl|[Ss]pider|[Ss]lurp|[Ss]crap|[Aa]rchiver|facebookexternalhit|meta-externalagent|[Ee]mbedly|[Bb]ytespider|[Aa]hrefs|[Ss]emrush|python-requests|[Pp]ython-urllib|aiohttp|[Gg]o-http-client|[Hh]eadless|[Pp]hantom[Jj][Ss]|[Ww]get|HTTrack|httrack)'
 # The deploy workflows' smoke test identifies itself with this user agent (curl -A).
 SMOKE_UA='virajdomadia-deploy-smoke'
 
@@ -35,6 +36,13 @@ block_rule() {
   "${VC[@]}" firewall rules add "Block bots and crawlers" --project "$1" \
     --condition "{\"type\":\"user_agent\",\"op\":\"re\",\"value\":\"$BOTS\"}" \
     --action deny --yes
+}
+
+deny_ai_bots() { # turned on first, then each group is set
+  "${VC[@]}" firewall managed-rulesets enable ai-bots --project "$1" --yes
+  for g in ai-crawlers ai-assistants; do
+    "${VC[@]}" firewall managed-rulesets update ai-bots --group "$g" --action deny --project "$1" --yes
+  done
 }
 
 rate_rule() { # $1 = project, rest = extra conditions
@@ -50,16 +58,21 @@ for p in "${WEB[@]}"; do
   # Bot Protection would challenge two server-to-server callers; let them through, and only them:
   # the deploy workflow's smoke test, and the API telling the web to refresh a page after an edit
   # (POST /revalidate or /api/revalidate, which checks its own secret).
+  # Pagecraft's API also has the web render an export (POST /api/export, same secret) and reads
+  # its template photos (static files under /templates/).
   "${VC[@]}" firewall rules add "Allow deploy smoke test and cache refresh" --project "$p" \
     --condition "{\"type\":\"user_agent\",\"op\":\"eq\",\"value\":\"$SMOKE_UA\"}" \
     --condition '{"type":"path","op":"inc","value":["/","/api/health"]}' \
     --or \
     --condition '{"type":"method","op":"eq","value":"POST"}' \
-    --condition '{"type":"path","op":"inc","value":["/revalidate","/api/revalidate"]}' \
+    --condition '{"type":"path","op":"inc","value":["/revalidate","/api/revalidate","/api/export"]}' \
+    --or \
+    --condition '{"type":"method","op":"eq","value":"GET"}' \
+    --condition '{"type":"path","op":"pre","value":"/templates/"}' \
     --action bypass --yes
   block_rule "$p"
   "${VC[@]}" firewall managed-rulesets update bot-protection --action challenge --project "$p" --yes
-  "${VC[@]}" firewall managed-rulesets update ai-bots --action deny --project "$p" --yes
+  deny_ai_bots "$p"
 done
 
 for p in "${API[@]}"; do
@@ -70,7 +83,7 @@ for p in "${API[@]}"; do
   else
     rate_rule "$p"
   fi
-  "${VC[@]}" firewall managed-rulesets update ai-bots --action deny --project "$p" --yes
+  deny_ai_bots "$p"
 done
 
 echo
